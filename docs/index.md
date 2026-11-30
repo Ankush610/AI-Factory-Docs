@@ -1,6 +1,6 @@
-# AI-Factory
+# AI-HPC-Stack
 
-AI-Factory turns a rack of servers into a **shared AI platform**. You open a web page, log in once, and can then:
+AI-HPC-Stack turns a rack of servers into a **shared AI platform**. You open a web page, log in once, and can then:
 
 - write code and notebooks in the browser,
 - train models on GPUs,

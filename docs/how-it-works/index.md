@@ -1,6 +1,6 @@
 # How it works
 
-These pages explain how each part of AI-Factory works and why it is built that way. For step-by-step
+These pages explain how each part of AI-HPC-Stack works and why it is built that way. For step-by-step
 help, see the [User guide](../user/index.md) or the [Admin guide](../admin/index.md).
 
 ## The big picture

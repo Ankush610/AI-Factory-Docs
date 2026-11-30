@@ -113,7 +113,7 @@ Service accounts sit below 1000, so they can never clash with a real person.
 
 ## What the user sees
 
-- One login page with the AI-Factory name and background.
+- One login page with the AI-HPC-Stack name and background.
 - The first time they log in (or after the admin reset their password): a page asking them to choose a new password.
 - The same username and password for the portal, SSH, MLflow and Model Hub.
 - They change their password with `passwd` over SSH.

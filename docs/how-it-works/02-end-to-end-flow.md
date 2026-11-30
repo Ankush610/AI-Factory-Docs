@@ -20,7 +20,7 @@ flowchart LR
 ### 1. Log in — [03](03-users-and-login.md), [04](04-web-portal-ood.md)
 - Alice opens the portal address in her browser.
 - The Keycloak login page appears. She types her cluster username and password.
-- She lands on the AI-Factory dashboard. The same login now works for MLflow and Model Hub, with no second password.
+- She lands on the AI-HPC-Stack dashboard. The same login now works for MLflow and Model Hub, with no second password.
 
 ### 2. Write code — [07](07-vscode-and-jupyter.md)
 - **Interactive Apps → VS Code** (or **Jupyter**). She picks "Editor only" or "GPU node", and clicks **Launch**.

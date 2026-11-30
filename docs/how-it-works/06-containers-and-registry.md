@@ -5,7 +5,7 @@
 A **container image** is a ready-made box of software: Python, PyTorch, CUDA and all their libraries, at fixed
 versions. Users run their code inside it, so they don't have to install anything.
 
-AI-Factory uses **two kinds**, for two jobs:
+AI-HPC-Stack uses **two kinds**, for two jobs:
 
 | | Apptainer image (`.sif` file) | OCI image (Docker-style) |
 |---|---|---|

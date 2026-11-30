@@ -2,7 +2,7 @@
 
 ## What it is
 
-The machines AI-Factory runs on, and what runs on each one. Everything else in these pages sits on top of this.
+The machines AI-HPC-Stack runs on, and what runs on each one. Everything else in these pages sits on top of this.
 
 ## The assumed cluster (one Rudra rack)
 

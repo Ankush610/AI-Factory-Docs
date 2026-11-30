@@ -1,0 +1,2 @@
+/* C-DAC logo is navy; make it white on the coloured header and nav drawer, as the portal does (ai-factory.css) */
+.md-logo img { height: 1.8rem; filter: brightness(0) invert(1); }

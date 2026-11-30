@@ -1,6 +1,6 @@
 # AI-Factory-Docs
 
-Source of the AI-Factory documentation site: https://ankush610.github.io/AI-Factory-Docs/
+Source of the AI-HPC-Stack documentation site: https://ankush610.github.io/AI-Factory-Docs/
 
 Pages are Markdown in `docs/`; the menu is `nav:` in `mkdocs.yml`.
 

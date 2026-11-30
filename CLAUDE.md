@@ -4,8 +4,8 @@ Guidance for Claude Code when working in this repository.
 
 ## What this is
 
-The source of the **AI-Factory documentation site** (MkDocs + Material), published at
-https://ankush610.github.io/AI-Factory-Docs/. It documents the AI-Factory platform that the install scripts in
+The source of the **AI-HPC-Stack documentation site** (MkDocs + Material), published at
+https://ankush610.github.io/AI-Factory-Docs/. It documents the AI-HPC-Stack platform that the install scripts in
 [OOD-Install](https://github.com/Ankush610/OOD-Install) build: LDAP, Open OnDemand, MLflow, VS Code, Jupyter, Model
 Hub + gateway, Keycloak, the Admin page and monitoring, on a Slurm + Kubernetes cluster.
 

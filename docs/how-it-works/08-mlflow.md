@@ -6,7 +6,7 @@
 - **Tracking:** every training run records its settings, scores, charts and files.
 - **Model registry:** the runs worth keeping are saved as named, numbered models (`churn` v1, v2…).
 
-AI-Factory runs **one shared MLflow server** for everyone. Each user sees **only their own** experiments and models.
+AI-HPC-Stack runs **one shared MLflow server** for everyone. Each user sees **only their own** experiments and models.
 
 ## Why we need it
 

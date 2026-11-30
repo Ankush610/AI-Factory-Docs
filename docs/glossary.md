@@ -9,7 +9,7 @@ Plain meanings of the words used in these pages.
 | **Admin notice** | a short note the admin leaves when stopping someone's session, job or endpoint. The user sees it under the portal's bell |
 | **Admission policy** | a rule Kubernetes checks before it accepts a new pod. If the pod breaks the rule, it is refused |
 | **API** | a way for programs to talk to each other. Here: sending data to a model and getting an answer back |
-| **API key** | a long secret string that proves who is calling. One per person in AI-Factory |
+| **API key** | a long secret string that proves who is calling. One per person in AI-HPC-Stack |
 | **Apptainer** | a container tool made for HPC. It runs an image as the normal user, with no root and no background service |
 | **Artifact** | a file saved with an MLflow run, for example the model itself or a chart |
 | **Back-channel logout** | Keycloak telling the portal directly "this login has ended", so open tabs are signed out too |
@@ -52,7 +52,7 @@ Plain meanings of the words used in these pages.
 | **OCI image** | the standard (Docker-style) container image format Kubernetes uses |
 | **OIDC (OpenID Connect)** | the standard way a web app asks a login server "who is this user?" |
 | **One-time password** | a first password from the admin that works once; at the first login the user must choose their own |
-| **OOD (Open OnDemand)** | the web portal: the front door of AI-Factory |
+| **OOD (Open OnDemand)** | the web portal: the front door of AI-HPC-Stack |
 | **`OOD_ADMIN`** | the one local admin account (`admin`). Not in LDAP, so it still works when LDAP is down. The only user of the Admin page and Cluster monitor |
 | **`OOD_AUTH`** | the `site.conf` switch for the portal's login: `keycloak` (one login page) or `ldap` (the browser's own password box) |
 | **Open VSX** | the open extension store VS Code in the browser uses instead of Microsoft's |
@@ -73,7 +73,7 @@ Plain meanings of the words used in these pages.
 | **Registry** | a server that stores container images. Ours is `master:5000` |
 | **Reserved vs used** | Slurm *reserves* CPUs, memory and GPUs for a job; the job may *use* less. The Cluster monitor shows both |
 | **Restart Web Server** | the portal menu item that restarts your own portal web server, so it picks up changed settings and apps |
-| **Rudra** | our single-rack AI system sold to customers. AI-Factory is its software |
+| **Rudra** | our single-rack AI system sold to customers. AI-HPC-Stack is its software |
 | **safetensors** | the safe, common file format for LLM weights |
 | **SIF** | an Apptainer image file (`.sif`) |
 | **`site.conf`** | the one settings file for a site. Every install script reads it |

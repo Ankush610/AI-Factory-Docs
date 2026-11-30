@@ -2,8 +2,8 @@
 
 ## What it is
 
-**Open OnDemand (OOD)** is the web portal, the front door of AI-Factory. It is an open-source portal made for
-HPC clusters. We brand it as **AI-Factory**, and add our own apps to it.
+**Open OnDemand (OOD)** is the web portal, the front door of AI-HPC-Stack. It is an open-source portal made for
+HPC clusters. We brand it as **AI-HPC-Stack**, and add our own apps to it.
 
 ## Why we need it
 
@@ -43,7 +43,7 @@ flowchart LR
 
 ## What the user sees
 
-- The AI-Factory login page (Keycloak), then the **home page**: our tools as cards, in sections, one below the other.
+- The AI-HPC-Stack login page (Keycloak), then the **home page**: our tools as cards, in sections, one below the other.
 
   | Section | Cards |
   |---|---|
@@ -68,7 +68,7 @@ type their address.
 
 ## What the admin does
 
-- Install: `2-ood/setup-ood.sh`. It sets up HTTPS, the login, the proxy, the Slurm cluster file, and the AI-Factory look.
+- Install: `2-ood/setup-ood.sh`. It sets up HTTPS, the login, the proxy, the Slurm cluster file, and the AI-HPC-Stack look.
 - **Login mode** is one setting in `site.conf`: `OOD_AUTH=keycloak` (one login for everything) or `ldap` (the
   browser asks for a password; this is the fallback). Rerun the script after changing it.
 - **Home page cards:** the tool list and texts are at the top of `2-ood/branding/_ai_tools.html.erb`. Rerun

@@ -3,7 +3,7 @@
 ## Log in
 
 1. Open the portal address in your browser. Your admin gives it to you, together with your username and a first password.
-2. The AI-Factory login page appears. Type your username and password.
+2. The AI-HPC-Stack login page appears. Type your username and password.
 3. **First login only:** you are asked to choose your own password. The first password from the admin works once.
 
 The same username and password now work everywhere: the portal, MLflow, Model Hub and SSH. You log in once in

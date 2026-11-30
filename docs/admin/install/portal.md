@@ -1,7 +1,7 @@
 # 2 · Web portal (Open OnDemand)
 
 > Installs Open OnDemand 4.2 on the login node, sets its web login (LDAP or Keycloak), connects it to Slurm, and
-> gives it the AI-Factory look: the tool-card home page, branding, and the notifications bell.
+> gives it the AI-HPC-Stack look: the tool-card home page, branding, and the notifications bell.
 
 **Folder:** [`OOD-Install/2-ood`](https://github.com/Ankush610/OOD-Install/tree/main/2-ood) ·
 **Explained in:** [Web portal](../../how-it-works/04-web-portal-ood.md) ·

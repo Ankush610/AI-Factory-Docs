@@ -1,11 +1,13 @@
-site_name: AI-Factory
-site_description: User and admin documentation for the AI-Factory platform (Rudra)
+site_name: AI-HPC-Stack
+site_description: User and admin documentation for the AI-HPC-Stack platform (Rudra)
 site_url: https://ankush610.github.io/AI-Factory-Docs/
 repo_url: https://github.com/Ankush610/AI-Factory-Docs
 edit_uri: edit/main/docs/
 
 theme:
   name: material
+  logo: assets/cdac-logo.svg
+  favicon: assets/cdac-logo.svg
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -25,6 +27,9 @@ theme:
     - content.code.copy
     - content.tabs.link
     - content.action.edit
+
+extra_css:
+  - stylesheets/extra.css
 
 markdown_extensions:
   - admonition
