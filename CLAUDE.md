@@ -107,7 +107,8 @@ Based on the Google developer documentation style guide:
 - Commands in fenced blocks with a language tag (`bash`, `text`, `yaml`), with a comment saying **where** they run
   (`# on master`, `# on the login node`) when it matters. Say when a script needs `sudo` and when it must **not**.
 - Tables for anything with more than two parallel facts. Bullets over long paragraphs.
-- Mermaid diagrams (```` ```mermaid ````) for real flows: requests, logins, data. Not for decoration.
+- Mermaid diagrams (```` ```mermaid ````) for real flows: requests, logins, data. Not for decoration. Each one gets a
+  zoom / drag / full-screen frame from `docs/javascripts/diagram-viewer.js`; nothing to add in the page.
 - Admonitions sparingly: `!!! warning` for things that break a cluster, `!!! note` / `!!! tip` for side facts.
 - Use "the login node", "master", "the portal" in prose; use the `site.conf` names (`LOGIN_HOST`, `MASTER_HOST`)
   in tables and commands.
