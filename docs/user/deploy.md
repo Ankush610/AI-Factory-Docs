@@ -66,6 +66,7 @@ When it works, go to the **API** tab to call it from your own code: [Call and sh
 - **Make public** on a model page: every user can then see it, deploy their own copy and download it.
 - **Make private** takes it back. Copies others already downloaded, and endpoints already running, stay until they end.
 - Models are either private or public. To give files to a few people only, copy the files to them yourself.
+  Sharing a model with chosen people or teams is planned: see [Model Hub](../how-it-works/09-model-hub.md#planned-share-a-model-with-people-or-teams).
 - The admin's base models (for example Qwen) are public models too: deploy your own copy of one.
 
 ## Download a model

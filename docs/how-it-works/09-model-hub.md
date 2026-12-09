@@ -105,6 +105,54 @@ stateDiagram-v2
   stopped and can deploy it again. See the [Admin guide](../admin/daily.md).
 - **After any slurm-bridge upgrade:** rerun `1-setup.sh` (or GPUs stop working inside pods).
 
+## Planned: share a model with people or teams
+
+!!! note "Planned, not built yet"
+    This section describes the plan. Today models are only private or public (see above).
+
+**What changes for users**
+- A model has three settings: **Private**, **Shared** (with chosen people and/or teams) or **Public**.
+- The owner picks people and teams on the model page (**Share**), with the same picker as endpoint sharing.
+  Sharing covers all versions of the model, new ones included.
+- People it is shared with see it under a **Shared with me** filter. They can deploy their own endpoint from it and
+  download it. They **can't** change it, share it further or make it public.
+- Removing someone (or removing them from the team) takes their access away within a minute. An endpoint they
+  already started keeps running until its time ends, as with public models.
+
+**How it will work**
+
+It reuses the **Make public** mechanism: the owner's choice is saved on the model in MLflow, and the same
+background job (every minute, as root) does the rest.
+
+```mermaid
+flowchart LR
+    O["Owner: Share<br/>(people + teams)"] --> T["Saved on the model<br/>in MLflow"]
+    T --> J["Background job<br/>(every minute)"]
+    J -- "teams → members" --> L["LDAP"]
+    J -- "ML / DL" --> M["copy in its own MLflow experiment<br/>READ only for those people"]
+    J -- "LLM" --> F["copy in the admin's models folder<br/>one file permission per person"]
+```
+
+| Model | Where the shared copy lives | Who can read it |
+|---|---|---|
+| ML / DL | its own MLflow experiment, one per shared model | MLflow READ for each allowed person (one experiment for all shared models would let everyone read all of them) |
+| LLM | `MODELS_ROOT/shared/<owner>/<model>/v<N>`, owned by root | one **POSIX ACL** entry per allowed person (`user:bob:r-X`); nobody can write |
+
+Why it's designed this way:
+- **A copy, not the owner's own files.** The owner's home is private, and a shared version must not change under
+  someone's endpoint. A hard link would share the owner's file, so the owner could still change it.
+- **One entry per person, not per team.** Teams are LDAP groups the filesystem can't see, and Model Hub pods run
+  with the user's ID but not their groups. The job turns each team into its members on every run.
+- **Pods need no new storage mount.** The admin's models folder is already mounted read-only in every endpoint.
+
+Checked on the cluster: ACLs on `/home` work over NFS from the compute nodes. The person it's shared with can read,
+everyone else is denied, nobody can write, and removing access works on the next file open.
+
+Limits it will have:
+- About 500 people per model (a filesystem limit). For more, make the model public.
+- Each shared LLM version is a full copy, counted against the owner's space. Making it public replaces the shared copy.
+- Still open: whether sharing should also be possible from MLflow's own permissions, or only from Model Hub.
+
 ## Limits and known issues
 
 - One model per endpoint, one or two GPUs on one node. Bigger models (across nodes) and auto-scaling are later.
